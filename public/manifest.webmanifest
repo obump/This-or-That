@@ -1,0 +1,19 @@
+{
+  "name": "사망토론",
+  "short_name": "사망토론",
+  "description": "둘 중 하나는 반드시 골라야 하는 병맛 디스토피아 토론 앱",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
